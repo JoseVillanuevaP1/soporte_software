@@ -1,0 +1,17 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>icono.ico</file>
+
+    <file>assets/bot1.png</file>
+    <file>assets/bot2.png</file>
+    <file>assets/bot3.png</file>
+    <file>assets/bot4.png</file>
+    <file>assets/bot5.png</file>
+    <file>assets/bot6.png</file>
+    <file>assets/bot7.png</file>
+    <file>assets/bot8.png</file>
+    <file>assets/bot9.png</file>
+    <file>assets/logo_soporte.png</file>
+  </qresource>
+</RCC>
